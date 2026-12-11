@@ -1,0 +1,6 @@
+{
+  "name": "Arm Control Pro",
+  "description": "Professional 6-DOF robotic arm controller and 3D simulator for Arduino Uno and HC-05 Bluetooth (3x MG996R + 3x SG90) with Arabic RTL interface.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
